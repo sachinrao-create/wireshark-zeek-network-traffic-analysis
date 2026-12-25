@@ -8,6 +8,7 @@ This project demonstrates basic network traffic capture, filtering, and analysis
 - **Nmap** (Local port scan simulation)
 - **Python 3** (Local HTTP server)
 - **OS:** Kali Linux (VM)
+- **Zeek** (Automated network traffic logging & analysis)
 
 ## ⚙️ Methodology
 1. Started packet capture on the **Loopback (`lo`)** interface in Wireshark.
