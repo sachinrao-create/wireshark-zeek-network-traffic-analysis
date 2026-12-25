@@ -16,7 +16,7 @@ This project demonstrates basic network traffic capture, filtering, and analysis
    - Local Web Server: `python3 -m http.server 8000`
 3. Simulated a safe port scan on localhost:
    - `nmap -p 7995-8005 127.0.0.1`
-4. Stopped the capture, saved it as `captures/packet.pcapng`, and analyzed it using display filters.
+4. Stopped the capture, saved it as `captures/Packet.pcapng`, and analyzed it using display filters.
 
 ## 🔍 Key Wireshark Display Filters Used
 | Traffic Type | Display Filter | Observation |
@@ -29,16 +29,16 @@ This project demonstrates basic network traffic capture, filtering, and analysis
 ## 📊 Screenshots & Results
 
 ### 1. Wireshark Capture Window
-![Main Capture](screenshots/01_main_capture.png)
+![Main Capture](screenshots/main%20capture.png)
 
 ### 2. ICMP Ping Traffic
-![ICMP Ping](screenshots/02_icmp_ping.png)
+![ICMP Ping](screenshots/icmp%20ping.png)
 
 ### 3. Simulated Port Scan (SYN Packets)
-![SYN Scan](screenshots/03_syn_port_scan.png)
+![SYN Scan](screenshots/sync%20port%20scan.png)
 
 ### 4. Protocol Hierarchy Summary
-![Protocol Hierarchy](screenshots/04_protocol_hierarchy.png)
+![Protocol Hierarchy](screenshots/protocol%20hierarchy.png)
 
 ## ✅ Conclusion
 Using Wireshark display filters and statistical views (`Protocol Hierarchy`), normal network communication can be separated from abnormal behavior like port scanning without complex automated tools.
